@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+    <title>booksy</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>    
+<body>
+<div class="navbar">
+<h1>booksy</h1>
+</div>
+<div class="container">
+    <div class="book-container">
+<h2>Rick dad Poor dad</h2>
+<h5>Author name</h5>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur quos veniam deleniti, amet porro distinctio ad consectetur dignissimos vitae ab qui est doloribus, similique illum! Culpa, tempora omnis! Corrupti, porro.</p>
+<button onclick="deletbook(event)">delete</button> 
+</div>
+</div>
+
+<div class="popup-overlay"></div>
+<div class="popup-box">
+    <h2>Add book</h2>
+    <form>
+        <input placeholder="book tittle" id="book-title-entry">
+        <input placeholder="book-author" id="book-author-entry">
+        <textarea placeholder="description" id="book-description-entry"></textarea>
+        <button id="add-book">add</button>
+        <button id="cancel-popup">cancel</button>
+    </form>
+</div>
+<button class="add-button" id="add-popup">+</button>
+
+        <script src="script.js"></script>
+    </body>
+</html>
